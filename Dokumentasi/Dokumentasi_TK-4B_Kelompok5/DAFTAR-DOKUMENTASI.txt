@@ -1,0 +1,31 @@
+DOKUMENTASI PRAKTIK TK-4B KELOMPOK 5
+Perancangan Sistem Berkas dan Penyimpanan
+
+Urutan file disusun mengikuti alur praktik dari pemeriksaan lingkungan sampai verifikasi integritas data.
+
+01-Pemeriksaan-Lingkungan-Ubuntu.png
+  Pemeriksaan username, hostname, tanggal, kernel, RAM, CPU, disk, dan direktori praktik.
+02-Pembaruan-Daftar-Paket.png
+  Pembaruan daftar paket Ubuntu menggunakan sudo apt update.
+03-Instalasi-F2FS-Tools.png
+  Instalasi paket f2fs-tools pada Ubuntu.
+04-Verifikasi-F2FS-Tools.png
+  Pemeriksaan lokasi mkfs.f2fs dan versi F2FS Tools 1.16.0; screenshot juga menampilkan proses instalasi sebelumnya.
+05-Pembuatan-Disk-Virtual.png
+  Pembuatan ext4.img dan f2fs.img masing-masing berukuran 512 MB.
+06-Pembuatan-Perangkat-Loop.png
+  Menghubungkan disk virtual ke perangkat loop /dev/loop2 dan /dev/loop6.
+07-Pembuatan-File-System-EXT4-F2FS.png
+  Memformat disk virtual dengan EXT4 dan F2FS serta memeriksa tipe file system menggunakan lsblk.
+08-Pemeriksaan-Mount-dan-Kapasitas.png
+  Pemeriksaan direktori mount, pembacaan berkas uji, dan kapasitas menggunakan df -hT.
+09-Pengujian-Penyimpanan-dan-Pembacaan.png
+  Pengaturan kepemilikan direktori, pembuatan berkas uji, pemeriksaan daftar berkas, dan pembacaan isi berkas.
+10-Pengujian-Unmount-dan-Mount-Ulang.png
+  Menjalankan sync, unmount, mount kembali, kemudian membaca ulang berkas uji.
+11-Pengujian-Kecepatan-Penulisan.png
+  Pengujian penulisan data 32 MiB pada EXT4 dan F2FS menggunakan time dd.
+12-Pemeriksaan-Integritas-SHA256.png
+  Membandingkan nilai hash SHA-256 dari berkas benchmark EXT4 dan F2FS.
+13-Verifikasi-Kesamaan-CMP.png
+  Membandingkan dua berkas benchmark menggunakan cmp dan memeriksa kode keluar 0.
